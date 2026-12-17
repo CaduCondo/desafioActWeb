@@ -2,6 +2,18 @@
 
 Este repositório apresenta uma solução robusta para o desafio técnico de automação, integrando testes de interface (E2E) utilizando o ecossistema **Robot Framework**.
 
+<!-- vitrine -->
+```mermaid
+flowchart LR
+  A[Push no GitHub] --> B[GitHub Actions]
+  B --> C[Robot Framework<br>SeleniumLibrary]
+  C --> D[Chrome headless]
+  C --> E[log.html e report.html<br>como artefatos da execução]
+```
+
+> Os relatórios de cada execução ficam na aba **Actions** do repositório, como artefatos.
+<!-- /vitrine -->
+
 ---
 
 ## 🛠️ Configuração e Requisitos
